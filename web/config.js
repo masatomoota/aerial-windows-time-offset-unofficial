@@ -651,10 +651,6 @@ function selectVideo(index) {
                                   <button class="w3-button w3-white w3-border w3-border-red w3-round-large" onclick="deselectAll()">Deselect All</button>
                                   <br><br>
                                   <select class="w3-select w3-border" style="width: 25%" id="videoType">
-                                     <option value="cityscape">Cityscape</option>
-                                     <option value="landscape">Landscape</option>
-                                     <option value="space">Space</option>
-                                     <option value="underwater">Underwater</option>
                                   </select> 
                                   <button class="w3-button w3-white w3-border w3-border-green w3-round-large" onclick="selectType()">Select Type</button>
                                   <button class="w3-button w3-white w3-border w3-border-red w3-round-large" onclick="deselectType()">Deselect Type</button>
@@ -676,6 +672,12 @@ function selectVideo(index) {
                                     <option value="never">never download</option>
                                   </select>
                                   </div>`).css('display', '');
+        const typePicker = document.getElementById('videoType');
+        for (const type of new Set(videos.map(v => v.type).filter(Boolean))) {
+            const label = type === 'tv_movies' ? 'TV & Movies' : type[0].toUpperCase() + type.slice(1);
+            typePicker.add(new Option(label, type));
+        }
+        typePicker.value = 'cityscape';
         let profiles = electron.store.get('videoProfiles');
         let html = "";
         for (let i = 0; i < profiles.length; i++) {

@@ -1,5 +1,9 @@
 const videos = structuredClone(electron.videos);
-let types = ["cityscape", "landscape", "underwater", "space"];
+const types = [...new Set(videos.map(v => v.type).filter(Boolean))];
+for (const type of types) {
+    const label = type === 'tv_movies' ? 'TV & Movies' : type[0].toUpperCase() + type.slice(1);
+    document.getElementById('filterTypeSelect').add(new Option(label, type));
+}
 let timeOfDays = [undefined, "day", "night"];
 
 
@@ -67,7 +71,7 @@ function displayFilterModal() {
 function createTypeSelect(selected, id) {
     let html = `<select id="${id}">`;
     types.forEach((value, index) => {
-        html += `<option ${value === selected ? "selected" : ""} value="${value}">${value}</option>`
+        html += `<option ${value === selected ? "selected" : ""} value="${value}">${value === "tv_movies" ? "TV &amp; Movies" : value}</option>`
     })
     html += "</select>";
     return html;

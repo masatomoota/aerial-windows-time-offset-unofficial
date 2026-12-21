@@ -59,3 +59,7 @@
 既存の選択はそのままなので、動画設定で追加したい映像を選ぶ。ペルーは HEVC のみで、
 H.264 設定時も 1080p HEVC を使う。再生には HEVC 対応環境が必要。
 一覧はアプリに同梱し、動画本体は Apple から取得する。
+
+## tvOS 27.3
+
+「Videos」の種類選択には同梱カタログの全ジャンルが並びます。**TV & Movies** は Ted Lasso、Foundation、Prehistoric Planet: Ice Age の3本です。H.264 指定時もこの3本には 1080p HEVC を使用します。

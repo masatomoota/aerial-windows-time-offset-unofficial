@@ -59,3 +59,7 @@ The bundled catalogue adds 25 US and India clips and 16 Peru clips from Apple's
 TVIdleScreen feeds (2026-12-13). Select them in video settings on existing installs.
 Peru requires HEVC playback and uses 1080p HEVC even at the H.264 setting.
 Video files are fetched directly from Apple.
+
+## tvOS 27.3
+
+The Videos type selector now lists every genre in the bundled catalogue, including **TV & Movies** (Ted Lasso, Foundation and Prehistoric Planet: Ice Age). The three new clips use HEVC, including on the 1080p AVC fallback path.

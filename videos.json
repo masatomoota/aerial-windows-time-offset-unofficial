@@ -256,7 +256,7 @@
     "accessibilityLabel": "China",
     "name": "Longji Rice Terraces",
     "pointsOfInterest": { "0": "Passing over the Longji rice terraces in Guangxi Province China" },
-    "type": "cityscape",
+    "type": "landscape",
     "src": {
       "H2641080p": "https://sylvan.apple.com/Videos/comp_CH_C002_C005_PSNK_v05_SDR_PS_FINAL_20180709_SDR_2K_AVC.mov",
       "H2651080p": "https://sylvan.apple.com/Aerials/2x/Videos/comp_CH_C002_C005_PSNK_v05_SDR_PS_FINAL_20180709_SDR_2K_HEVC.mov",
@@ -2274,6 +2274,45 @@
     "src": {
       "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_HD_1920x1080_HEVC.mov",
       "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "F50639F6-A6E2-429F-A304-8192AB7B8199",
+    "accessibilityLabel": "Ted Lasso",
+    "name": "Ted Lasso",
+    "pointsOfInterest": {
+      "0": "Ted Lasso"
+    },
+    "type": "tv_movies",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "20BF1226-C110-4F7A-A493-CE2DCF2B8F18",
+    "accessibilityLabel": "Foundation",
+    "name": "Foundation",
+    "pointsOfInterest": {
+      "0": "Foundation"
+    },
+    "type": "tv_movies",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_HD_1920x1080_HEVC_v2.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_UHD_3840x2160_HEVC_v2.mov"
+    }
+  },
+  {
+    "id": "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8",
+    "accessibilityLabel": "Prehistoric Planet: Ice Age",
+    "name": "Prehistoric Planet: Ice Age",
+    "pointsOfInterest": {
+      "0": "Prehistoric Planet: Ice Age"
+    },
+    "type": "tv_movies",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_UHD_3840x2160_HEVC.mov"
     }
   }
 ]
